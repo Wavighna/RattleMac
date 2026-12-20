@@ -1,0 +1,74 @@
+[
+  {
+    "trial": 0,
+    "app": "Firefox",
+    "first_request_ms": 1028.0,
+    "two_frames_ms": 1095.8
+  },
+  {
+    "trial": 0,
+    "app": "Rattle",
+    "first_request_ms": 422.4,
+    "two_frames_ms": 462.8
+  },
+  {
+    "trial": 1,
+    "app": "Rattle",
+    "first_request_ms": 392.0,
+    "two_frames_ms": 435.6
+  },
+  {
+    "trial": 1,
+    "app": "Firefox",
+    "first_request_ms": 643.6,
+    "two_frames_ms": 711.6
+  },
+  {
+    "trial": 2,
+    "app": "Firefox",
+    "first_request_ms": 684.7,
+    "two_frames_ms": 759.7
+  },
+  {
+    "trial": 2,
+    "app": "Rattle",
+    "first_request_ms": 363.0,
+    "two_frames_ms": 407.6
+  },
+  {
+    "trial": 3,
+    "app": "Rattle",
+    "first_request_ms": 392.5,
+    "two_frames_ms": 435.0
+  },
+  {
+    "trial": 3,
+    "app": "Firefox",
+    "first_request_ms": 659.8,
+    "two_frames_ms": 725.5
+  },
+  {
+    "trial": 4,
+    "app": "Firefox",
+    "first_request_ms": 651.3,
+    "two_frames_ms": 734.2
+  },
+  {
+    "trial": 4,
+    "app": "Rattle",
+    "first_request_ms": 350.1,
+    "two_frames_ms": 402.9
+  },
+  {
+    "trial": 5,
+    "app": "Rattle",
+    "first_request_ms": 384.6,
+    "two_frames_ms": 447.8
+  },
+  {
+    "trial": 5,
+    "app": "Firefox",
+    "first_request_ms": 648.1,
+    "two_frames_ms": 718.6
+  }
+]
